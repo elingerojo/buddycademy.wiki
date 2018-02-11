@@ -1,3 +1,7 @@
+# BuddyCademy
+
+_Escuela práctica en uso de cryptomonedas_
+
 ## Antecedentes
 
 * La llegada de las cryptomonedas modificará el uso del dinero en planeta entero 
