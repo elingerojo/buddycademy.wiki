@@ -8,6 +8,8 @@ El cliente de McNamara prestó sus tarjetas a algunos vecinos para que realizara
 
 Tanto el incidente de olvidar la billetera en casa, como la conversación que habían sostenido durante la velada le dio McNamara la idea de crear una única tarjeta de crédito que se pudiera utilizar en varios comercios.
 
+![First Dinners Club credit card](http://pulldrop.com/buddycademy/www/assets/img/dinersclub2.JPG)
+
 Así surgió la **Diners Club, tarjeta de papel que en principio se le dio a unos 200 conocidos de McNamara y que era aceptada en 14 restaurantes neoyorkinos.**
 
 El éxito obtenido por el empresario fue replicado por **American Express**, una compañía que utilizó el mismo concepto pero para el área de turismo.
