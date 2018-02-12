@@ -1,10 +1,13 @@
 ## Visión
 
-> Una casa de cambio en cada celular
+> Una cajero en cada celular que pueda manejar dinero convencional y cryptomonedas
+
+Individuos realizando operaciones comerciales entre particulars en la moneda y/o cryptomoneda de su elección
 
 ## Misión
 
 > Simplificar acceso a cryptomonedas
+
 ## Valores
 
 * Eficiencia
