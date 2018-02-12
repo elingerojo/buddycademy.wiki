@@ -1,6 +1,18 @@
-# BuddyCademy
+# Fundación BuddyCademy
 
-_Escuela práctica en uso de cryptomonedas_
+_Organización para desarrolladores de escuelas prácticas en uso de cryptomonedas_
+
+Estos documentos están enfocados para los desarrolladores de BuddyCademy, no para los alumnos
+
+## Introducción
+
+* La llegada de las cryptomonedas modificará el uso del dinero en planeta entero. Un cambio semejante al nacimiento de las tarjetas de crédito.
+* Cada individuo se enfrentará al reto de adaptarse a ese cambio a nivel personal y profesional
+
+Las escuelas están enfocadas en capitalizar el interés en las cryptomonedas a base de ofrecer cursos prácticos para su manejo
+
+
+Las escuelas son esencialmente idénticas
 
 ## Antecedentes
 
