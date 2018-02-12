@@ -6,8 +6,8 @@ Estos documentos están enfocados para los desarrolladores de BuddyCademy, no pa
 
 ## Introducción
 
-* La llegada de las cryptomonedas modificará el uso del dinero en planeta entero. Un cambio semejante [al nacimiento de las tarjetas de crédito](../wiki/Breve-historia-del-nacimiento-de-las-tarjetas-de-crédito).
-* Cada individuo se enfrentará al reto de adaptarse a ese cambio a nivel personal y profesional
+* La llegada de las cryptomonedas modificará el uso del dinero en planeta entero. Un cambio semejante [al nacimiento de las tarjetas de crédito](../wiki/Breve-historia-del-nacimiento-de-las-tarjetas-de-crédito) pero mas agresivo en su complejidad.
+* Cada individuo se enfrentará al reto de adaptarse a ese cambio a nivel personal y profesional para evitar la desventaja de "quedarse atrás" en monedas ineficientes e injustas
 * Las escuelas están enfocadas en capitalizar el interés en las cryptomonedas a base de ofrecer cursos prácticos para su manejo
 
 
